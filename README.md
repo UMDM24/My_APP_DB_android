@@ -26,5 +26,3 @@ Lectura (Read): Consulta a la base de datos y renderizado dinámico de los regis
 
 ## Autores
 * Uberto De aguas Manga
-
-* Francisco Salas Camargo
